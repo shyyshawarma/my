@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Government of India Color Scheme */
+    --background: 0 0% 98%;
+    --foreground: 220 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 15%;
+
+    /* Indian Saffron as primary */
+    --primary: 25 100% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Indian Green as secondary */
+    --secondary: 140 85% 28%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Navy blue accent */
+    --accent: 220 80% 25%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 92%;
+    --ring: 25 100% 60%;
+
+    --radius: 0.5rem;
+
+    /* Government top bar */
+    --gov-bar: 220 25% 12%;
+    --gov-bar-foreground: 0 0% 100%;
+
+    /* Dashboard specific */
+    --dashboard-bg: 220 15% 96%;
+    --metric-card: 0 0% 100%;
+    --chart-primary: 25 100% 60%;
+    --chart-secondary: 140 85% 28%;
+    --chart-accent: 220 80% 55%;
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 25 100% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 140 85% 28%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 15% 65%;
+
+    --accent: 220 80% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 25 100% 60%;
+
+    --gov-bar: 220 25% 5%;
+    --gov-bar-foreground: 0 0% 100%;
+
+    --dashboard-bg: 220 25% 10%;
+    --metric-card: 220 25% 12%;
+    --chart-primary: 25 100% 60%;
+    --chart-secondary: 140 85% 35%;
+    --chart-accent: 220 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
